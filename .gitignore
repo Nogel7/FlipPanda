@@ -1,1 +1,37 @@
 /.metadata/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.springBeans
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Logs
+*.log
+log/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Security sensitive files
+**/db.properties
+**/application-*.properties
+**/application-*.yml

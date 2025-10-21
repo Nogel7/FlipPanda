@@ -1,0 +1,8 @@
+# Database Configuration Example
+# Copy this file to db.properties and update with your actual credentials
+# DO NOT commit db.properties to version control
+
+db.driverClassName=net.sf.log4jdbc.sql.jdbcapi.DriverSpy
+db.jdbcUrl=jdbc:log4jdbc:oracle:thin:@localhost:1521/XEPDB1
+db.username=your_username_here
+db.password=your_password_here
